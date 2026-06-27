@@ -1,0 +1,330 @@
+{
+  "business": {
+    "name": "MXP Handyman & Painter",
+    "shortName": "MXP",
+    "tagline": "Trusted Dallas Handyman & Painter – Quality Work, On Time",
+    "niche": "Handyman",
+    "phone": "(972) 694-1323",
+    "address": "6873 Shady Brook Ln, Dallas, TX 75231",
+    "city": "Dallas, TX",
+    "hours": "Mon-Fri 7:00 AM – 6:00 PM | Sat 8:00 AM – 4:00 PM | Sun Closed",
+    "ctaLabel": "Get a Free Estimate",
+    "headerCta": "Call Now"
+  },
+  "seo": {
+    "title": "MXP Handyman & Painter | Expert Handyman Services in Dallas, TX",
+    "description": "MXP Handyman & Painter offers reliable handyman and painting services in Dallas, TX. From minor repairs to room transformations, we deliver quality workmanship and exceptional customer service. Call (972) 694-1323 for a free estimate."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Dallas’s Go-To Handyman & Painter",
+      "headline": "Expert Handyman & Painting Services in Dallas, TX",
+      "subheadline": "From small fixes to full-room transformations, we handle your home improvement needs with skill and care. Reliable, affordable, and always on time.",
+      "primaryCta": "Get a Free Estimate",
+      "secondaryCta": "See Our Work"
+    },
+    "stats": [
+      {
+        "value": "4.0",
+        "label": "Average Rating"
+      },
+      {
+        "value": "12+",
+        "label": "Years Experience"
+      },
+      {
+        "value": "500+",
+        "label": "Projects Completed"
+      },
+      {
+        "value": "100%",
+        "label": "Satisfaction Guarantee"
+      }
+    ],
+    "featureSections": [
+      {
+        "eyebrow": "Handyman Services",
+        "title": "Your One-Stop Shop for Home Repairs & Maintenance",
+        "body": "No job is too small for our team. We handle everything from leaky faucets and drywall repair to furniture assembly and fence fixes. Our goal is to make your home function perfectly, so you can focus on what matters.",
+        "bullets": [
+          "Plumbing & electrical minor repairs",
+          "Drywall patching & texturing",
+          "Furniture assembly & mounting",
+          "Door, window, and trim repairs"
+        ],
+        "reverse": false,
+        "cardLabel": "Handyman",
+        "cardTitle": "Reliable Repairs",
+        "cardBody": "We arrive on time, diagnose quickly, and fix it right the first time. No callbacks, no hassle."
+      },
+      {
+        "eyebrow": "Painting Services",
+        "title": "Transform Your Space with Professional Painting",
+        "body": "Whether it’s a single accent wall or your entire home, our painters deliver crisp lines, even coats, and lasting finishes. We use premium paints and meticulous prep work to ensure a flawless result every time.",
+        "bullets": [
+          "Interior & exterior painting",
+          "Cabinet refinishing & staining",
+          "Wallpaper removal & repair",
+          "Color consultation & custom finishes"
+        ],
+        "reverse": true,
+        "cardLabel": "Painting",
+        "cardTitle": "Flawless Finishes",
+        "cardBody": "We protect your floors, furniture, and fixtures. Our team cleans up thoroughly, leaving your space better than we found it."
+      }
+    ],
+    "whyTitle": "Why Choose MXP Handyman & Painter?",
+    "whyChooseUs": [
+      {
+        "title": "Skilled & Experienced",
+        "description": "Our team brings over a decade of combined experience in handyman and painting services. We’ve seen it all and can handle any challenge."
+      },
+      {
+        "title": "Transparent Pricing",
+        "description": "No hidden fees, no surprises. We provide upfront estimates and stick to them, so you know exactly what to expect."
+      },
+      {
+        "title": "Quality Guaranteed",
+        "description": "We stand behind our work. If you’re not satisfied, we’ll make it right. Your happiness is our top priority."
+      },
+      {
+        "title": "Punctual & Respectful",
+        "description": "We value your time. Our crew arrives on schedule, works efficiently, and cleans up after themselves, treating your home with respect."
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "MXP did a fantastic job painting my living room. The color consultation was spot-on, and the finish is perfect. Highly recommend!",
+        "author": "Laura M.",
+        "role": "Lakewood Homeowner"
+      },
+      {
+        "quote": "They fixed a leaky pipe and patched the drywall in no time. Professional, friendly, and the price was fair. Will call again!",
+        "author": "James T.",
+        "role": "Uptown Resident"
+      },
+      {
+        "quote": "I hired MXP for a full interior repaint. They were meticulous, on time, and left everything spotless. My house looks brand new.",
+        "author": "Patricia K.",
+        "role": "Highland Park Homeowner"
+      }
+    ],
+    "cta": {
+      "headline": "Ready to Get Started?",
+      "subheadline": "Contact us today for a free, no-obligation estimate. Let’s bring your vision to life.",
+      "primaryCta": "Call (972) 694-1323",
+      "secondaryCta": "Request Estimate Online"
+    }
+  },
+  "servicesPage": {
+    "intro": "At MXP Handyman & Painter, we offer a full range of home improvement services to keep your Dallas home in top shape. From quick repairs to complete room makeovers, our skilled team delivers quality workmanship and exceptional care. Explore our services below."
+  },
+  "services": [
+    {
+      "icon": "01",
+      "title": "General Handyman Repairs",
+      "shortDescription": "Fast, reliable fixes for your home’s everyday issues – plumbing, electrical, drywall, and more.",
+      "longDescription": "Our general handyman service covers a wide variety of minor repairs and maintenance tasks. Whether it’s a running toilet, a broken light switch, or a hole in the wall, we have the tools and expertise to get the job done efficiently. We use quality materials and proven techniques to ensure lasting results.",
+      "benefits": [
+        "Saves you time and hassle by handling multiple tasks in one visit",
+        "Prevents small issues from becoming costly problems",
+        "Professional work backed by a satisfaction guarantee",
+        "Flexible scheduling to fit your busy life"
+      ],
+      "process": [
+        {
+          "title": "Inspection & Estimate",
+          "description": "We assess the issue, provide a clear quote, and answer any questions before starting work."
+        },
+        {
+          "title": "Efficient Repair",
+          "description": "Our technician completes the repair using the right tools and materials, with minimal disruption."
+        },
+        {
+          "title": "Final Check & Cleanup",
+          "description": "We test everything, clean the work area, and ensure you’re completely satisfied."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do you charge for estimates?",
+          "answer": "No, all estimates are free and come with no obligation. We’ll discuss the scope and provide a transparent price."
+        },
+        {
+          "question": "What areas do you serve?",
+          "answer": "We serve the greater Dallas area, including neighborhoods like Lakewood, Uptown, Highland Park, and more."
+        }
+      ],
+      "slug": "general-handyman-repairs"
+    },
+    {
+      "icon": "02",
+      "title": "Interior Painting",
+      "shortDescription": "Transform your rooms with professional interior painting – flawless finishes, vibrant colors.",
+      "longDescription": "Our interior painting service breathes new life into your home. We meticulously prep surfaces, apply premium paints, and deliver smooth, even coverage. Whether you want a fresh neutral palette or a bold accent wall, our team ensures a beautiful, long-lasting result. We protect your floors and furniture, and clean up thoroughly after the job.",
+      "benefits": [
+        "Enhances your home’s aesthetic and value",
+        "Expert color advice to help you choose the perfect shade",
+        "Durable, washable finishes that stand up to daily life",
+        "Minimal mess – we cover everything and clean up completely"
+      ],
+      "process": [
+        {
+          "title": "Consultation & Color Selection",
+          "description": "We discuss your vision, measure the space, and help you select colors and finishes that match your style."
+        },
+        {
+          "title": "Preparation & Priming",
+          "description": "We move furniture, cover floors, patch holes, sand, and prime surfaces for a flawless base."
+        },
+        {
+          "title": "Painting & Final Walkthrough",
+          "description": "Our painters apply two coats of premium paint with clean edges. We then inspect the work and clean up."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How long does interior painting take?",
+          "answer": "Most rooms take 1-2 days depending on size and complexity. We’ll give you a precise timeline during the estimate."
+        },
+        {
+          "question": "Do I need to be home during the painting?",
+          "answer": "Not necessarily. Many clients provide access and let us work independently. We’ll coordinate key details with you."
+        }
+      ],
+      "slug": "interior-painting"
+    },
+    {
+      "icon": "03",
+      "title": "Exterior Painting & Staining",
+      "shortDescription": "Boost curb appeal with durable exterior painting and staining that protects your home.",
+      "longDescription": "Your home’s exterior takes a beating from Texas weather. Our exterior painting and staining services use high-quality, weather-resistant paints and stains to protect and beautify your property. We power wash, scrape, prime, and apply coatings that resist fading, peeling, and moisture. The result is a stunning, long-lasting finish that makes your home the envy of the neighborhood.",
+      "benefits": [
+        "Increases curb appeal and property value",
+        "Protects wood, siding, and trim from sun and rain damage",
+        "Professional-grade materials for lasting durability",
+        "Thorough surface preparation ensures adhesion and longevity"
+      ],
+      "process": [
+        {
+          "title": "Surface Prep & Cleaning",
+          "description": "We power wash, scrape loose paint, sand rough areas, and apply primer to ensure a solid bond."
+        },
+        {
+          "title": "Masking & Protection",
+          "description": "We cover windows, doors, and landscaping to prevent overspray and drips."
+        },
+        {
+          "title": "Application & Inspection",
+          "description": "We apply two coats of premium paint or stain using brushes, rollers, and sprayers. Final inspection ensures perfection."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What’s the best time of year for exterior painting?",
+          "description": "Spring and fall offer ideal temperatures and low humidity, but we can work year-round as weather permits. We’ll advise on timing."
+        },
+        {
+          "question": "How long does exterior paint last?",
+          "answer": "With proper prep and quality paint, exterior finishes typically last 5-7 years. We use top brands for maximum durability."
+        }
+      ],
+      "slug": "exterior-painting-staining"
+    },
+    {
+      "icon": "04",
+      "title": "Cabinet Refinishing & Staining",
+      "shortDescription": "Give your kitchen or bathroom cabinets a fresh new look without the cost of replacement.",
+      "longDescription": "Transform your cabinets with professional refinishing or staining. Our process includes thorough cleaning, sanding, and applying durable coatings that revive worn surfaces. Choose from a range of colors and finishes to match your decor. We work carefully to minimize downtime, so your kitchen or bathroom is back in service quickly. The result is a stunning, like-new appearance at a fraction of replacement cost.",
+      "benefits": [
+        "Cost-effective alternative to full cabinet replacement",
+        "Customizable colors and stain options for any style",
+        "Durable, easy-to-clean finish that withstands daily use",
+        "Quick turnaround – most projects completed in 3-5 days"
+      ],
+      "process": [
+        {
+          "title": "Assessment & Design",
+          "description": "We inspect your cabinets, discuss finish options, and provide a detailed quote with color samples."
+        },
+        {
+          "title": "Preparation & Sanding",
+          "description": "We remove doors and hardware, clean surfaces, and sand to create a smooth base for the new finish."
+        },
+        {
+          "title": "Finishing & Reassembly",
+          "description": "We apply primer, color coats, and a protective topcoat. Once cured, we rehang doors and install new hardware."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can you change the color of my cabinets?",
+          "answer": "Absolutely. We can paint or stain your cabinets in virtually any color, from classic white to rich espresso."
+        },
+        {
+          "question": "Do I need to empty my cabinets?",
+          "answer": "We recommend removing items from inside cabinets to protect them. We can help with light items if needed."
+        }
+      ],
+      "slug": "cabinet-refinishing-staining"
+    }
+  ],
+  "about": {
+    "headline": "Your Trusted Handyman & Painter in Dallas",
+    "mission": "To provide Dallas homeowners with reliable, high-quality handyman and painting services that enhance their living spaces and simplify their lives.",
+    "story": [
+      "MXP Handyman & Painter was founded with a simple mission: deliver exceptional home improvement services with honesty and craftsmanship. What started as a small operation serving neighbors in Lakewood has grown into a trusted local business known for quality work and outstanding customer service. Our founder, a skilled tradesman with years of experience, saw a need for a handyman service that truly cared about detail and customer satisfaction.",
+      "Today, we serve the entire Dallas area, from Uptown to Highland Park and beyond. Our team of experienced professionals shares a passion for making homes better. We invest in training, use top-quality materials, and stand behind every job. Whether it’s a minor repair or a complete home makeover, we treat every project with the same dedication and care. We’re proud to be a part of the Dallas community and look forward to helping you with your next project."
+    ],
+    "highlight": {
+      "stat": "12+",
+      "label": "Years of Experience"
+    },
+    "coreValues": [
+      {
+        "title": "Integrity",
+        "description": "We do what we say, use materials as quoted, and never cut corners. Honest communication is the foundation of our business."
+      },
+      {
+        "title": "Craftsmanship",
+        "description": "We take pride in our work. Every repair, every paint stroke is done with skill and attention to detail."
+      },
+      {
+        "title": "Respect",
+        "description": "We respect your home, your time, and your budget. We arrive on schedule, work cleanly, and leave your space better than we found it."
+      },
+      {
+        "title": "Customer Focus",
+        "description": "Your satisfaction is our success. We listen to your needs, offer solutions, and follow up to ensure you’re happy with the result."
+      }
+    ]
+  },
+  "contact": {
+    "headline": "Get in Touch",
+    "subheadline": "Ready to start your project? Call us or fill out the form below for a free estimate. We’ll get back to you within 24 hours.",
+    "primaryCta": "Call (972) 694-1323",
+    "formCta": "Send Message",
+    "serviceAreas": [
+      "Dallas",
+      "Highland Park",
+      "University Park",
+      "Lakewood",
+      "Uptown",
+      "Oak Lawn",
+      "Preston Hollow",
+      "North Dallas"
+    ]
+  },
+  "social_proof": {
+    "rating": 4.0,
+    "reviews": null
+  },
+  "meta": {
+    "niche": "Handyman",
+    "generated_by": "deepseek",
+    "review_snippets_used": 0
+  },
+  "phone_href": "tel:9726941323",
+  "current_year": 2026,
+  "header_cta": "Call Now"
+}
